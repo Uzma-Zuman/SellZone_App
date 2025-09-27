@@ -1,16 +1,22 @@
-# sellzone_app
+# 🚀 SellZone_App
 
-A new Flutter project.
+An E-commerce Flutter application.  
+Currently **in development** 🛠️ — I’m actively working on this project to build a modern shopping experience.
 
-## Getting Started
+## 📌 Features (Work in Progress)
+- 🛒 Product browsing
+- 🔍 Search with filters
+- 👤 User authentication (Login / Signup / Forgot Password)
+- 🛍️ Cart & Checkout flow
+- 💳 Payment integration (planned)
 
-This project is a starting point for a Flutter application.
+## 🔄 Project Status
+📢 **Currently Working On:** Implementing authentication and UI design improvements.  
+Expect frequent updates as the project evolves!
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Getting Started
+This project is a Flutter app. To run locally:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter run
